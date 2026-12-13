@@ -1,0 +1,174 @@
+{
+  "rows_raw": 541909,
+  "rows_clean": 392692,
+  "customers": 4338,
+  "invoices": 18532,
+  "uk_share_of_transactions": 0.8982,
+  "k": 4,
+  "silhouette_k4": 0.3368,
+  "davies_bouldin_k4": 1.013,
+  "stability_ari_mean": 0.9264,
+  "kmeans_scores_by_k": {
+    "2": {
+      "inertia": 6488.0066,
+      "silhouette": 0.434,
+      "davies_bouldin": 0.892,
+      "calinski_harabasz": 4361.3903
+    },
+    "3": {
+      "inertia": 4879.1343,
+      "silhouette": 0.3381,
+      "davies_bouldin": 1.0483,
+      "calinski_harabasz": 3613.827
+    },
+    "4": {
+      "inertia": 3962.7034,
+      "silhouette": 0.3368,
+      "davies_bouldin": 1.013,
+      "calinski_harabasz": 3299.8621
+    },
+    "5": {
+      "inertia": 3331.7328,
+      "silhouette": 0.3157,
+      "davies_bouldin": 0.9947,
+      "calinski_harabasz": 3148.094
+    },
+    "6": {
+      "inertia": 2875.4012,
+      "silhouette": 0.3143,
+      "davies_bouldin": 1.0201,
+      "calinski_harabasz": 3054.9145
+    },
+    "7": {
+      "inertia": 2573.1765,
+      "silhouette": 0.309,
+      "davies_bouldin": 0.9766,
+      "calinski_harabasz": 2928.8835
+    },
+    "8": {
+      "inertia": 2359.5689,
+      "silhouette": 0.3021,
+      "davies_bouldin": 0.9931,
+      "calinski_harabasz": 2793.1254
+    },
+    "9": {
+      "inertia": 2178.465,
+      "silhouette": 0.2799,
+      "davies_bouldin": 1.0148,
+      "calinski_harabasz": 2691.5299
+    },
+    "10": {
+      "inertia": 2021.2739,
+      "silhouette": 0.277,
+      "davies_bouldin": 1.0205,
+      "calinski_harabasz": 2615.3374
+    }
+  },
+  "segments": {
+    "High-Value": {
+      "customers": 699,
+      "recency_mean": 11.37,
+      "recency_median": 8.0,
+      "frequency_mean": 13.88,
+      "frequency_median": 10.0,
+      "monetary_mean": 8194.29,
+      "monetary_median": 3750.4,
+      "total_revenue": 5727810.03,
+      "% customers": 16.11,
+      "% revenue": 64.45
+    },
+    "Regular": {
+      "customers": 1178,
+      "recency_mean": 69.95,
+      "recency_median": 53.5,
+      "frequency_mean": 4.14,
+      "frequency_median": 4.0,
+      "monetary_mean": 1814.5,
+      "monetary_median": 1351.82,
+      "total_revenue": 2137476.65,
+      "% customers": 27.16,
+      "% revenue": 24.05
+    },
+    "Occasional": {
+      "customers": 826,
+      "recency_mean": 17.28,
+      "recency_median": 16.0,
+      "frequency_mean": 2.18,
+      "frequency_median": 2.0,
+      "monetary_mean": 555.8,
+      "monetary_median": 480.11,
+      "total_revenue": 459089.32,
+      "% customers": 19.04,
+      "% revenue": 5.17
+    },
+    "At-Risk": {
+      "customers": 1635,
+      "recency_mean": 180.27,
+      "recency_median": 173.0,
+      "frequency_mean": 1.32,
+      "frequency_median": 1.0,
+      "monetary_mean": 344.24,
+      "monetary_median": 296.64,
+      "total_revenue": 562832.89,
+      "% customers": 37.69,
+      "% revenue": 6.33
+    }
+  },
+  "recsys_products": 3130,
+  "recsys_density": 0.01954,
+  "recsys_basket_hr10": 0.1749,
+  "recsys_basket_popularity_hr10": 0.0415,
+  "recsys_single_hr5": 0.0565,
+  "recsys_single_popularity_hr5": 0.0207,
+  "recsys_coverage": 0.9581,
+  "similarity_comparison": {
+    "cosine (used)": {
+      "basket hit rate @10": 0.1729,
+      "single-product hit rate @5": 0.0563
+    },
+    "cosine, heavy buyers down-weighted": {
+      "basket hit rate @10": 0.1882,
+      "single-product hit rate @5": 0.054
+    },
+    "Jaccard": {
+      "basket hit rate @10": 0.1938,
+      "single-product hit rate @5": 0.0547
+    },
+    "raw co-occurrence count": {
+      "basket hit rate @10": 0.0924,
+      "single-product hit rate @5": 0.0538
+    }
+  },
+  "algorithm_comparison": {
+    "KMeans (k=4)": {
+      "clusters": 4,
+      "noise %": 0.0,
+      "silhouette": 0.3368,
+      "davies_bouldin": 1.013
+    },
+    "Agglomerative, Ward (k=4)": {
+      "clusters": 4,
+      "noise %": 0.0,
+      "silhouette": 0.2974,
+      "davies_bouldin": 1.0022
+    },
+    "Gaussian mixture (k=4)": {
+      "clusters": 4,
+      "noise %": 0.0,
+      "silhouette": 0.1751,
+      "davies_bouldin": 1.7047
+    },
+    "DBSCAN (eps=0.3, min_samples=15)": {
+      "clusters": 5,
+      "noise %": 15.7,
+      "silhouette": 0.127,
+      "davies_bouldin": 1.8506
+    },
+    "DBSCAN (eps=0.5, min_samples=15)": {
+      "clusters": 2,
+      "noise %": 3.1,
+      "silhouette": 0.2989,
+      "davies_bouldin": 1.0541
+    }
+  }
+}

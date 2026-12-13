@@ -1,0 +1,57 @@
+{
+  "cluster_to_label": {
+    "0": "High-Value",
+    "1": "At-Risk",
+    "3": "Regular",
+    "2": "Occasional"
+  },
+  "profile": {
+    "High-Value": {
+      "customers": 699,
+      "% customers": 16.11,
+      "recency_mean": 11.37,
+      "frequency_mean": 13.88,
+      "monetary_mean": 8194.29,
+      "% revenue": 64.45
+    },
+    "Regular": {
+      "customers": 1178,
+      "% customers": 27.16,
+      "recency_mean": 69.95,
+      "frequency_mean": 4.14,
+      "monetary_mean": 1814.5,
+      "% revenue": 24.05
+    },
+    "Occasional": {
+      "customers": 826,
+      "% customers": 19.04,
+      "recency_mean": 17.28,
+      "frequency_mean": 2.18,
+      "monetary_mean": 555.8,
+      "% revenue": 5.17
+    },
+    "At-Risk": {
+      "customers": 1635,
+      "% customers": 37.69,
+      "recency_mean": 180.27,
+      "frequency_mean": 1.32,
+      "monetary_mean": 344.24,
+      "% revenue": 6.33
+    }
+  },
+  "training_ranges": {
+    "Recency": [
+      0.0,
+      373.0
+    ],
+    "Frequency": [
+      1.0,
+      209.0
+    ],
+    "Monetary": [
+      3.75,
+      280206.02
+    ]
+  },
+  "snapshot_date": "2023-12-09"
+}
