@@ -8,6 +8,15 @@ Two things built from one year of online retail transactions (Dec 2022 to Dec 20
 
 Both are served by a Streamlit app.
 
+## Screenshots
+**Product Recommendations** (input: PARTY BUNTING)
+
+![Product recommendations tab](screenshots/recommendations.png)
+
+**Customer Segmentation** (input: Recency 5, Frequency 20, Monetary 900)
+
+![Customer segmentation tab](screenshots/segmentation.png)
+
 ## Files
 | Path | What it is |
 |---|---|
@@ -16,6 +25,7 @@ Both are served by a Streamlit app.
 | `models/` | Trained artefacts written by the notebook (scaler, KMeans, segment info, recommender neighbours) |
 | `outputs/` | Figures and `results_summary.json` |
 | `REPORT.md` | Findings, results and the reasoning behind each method choice |
+| `screenshots/` | Images used in this README |
 | `data/online_retail.csv` | Not in the repo, put it here to re-run the notebook |
 
 ## Run
