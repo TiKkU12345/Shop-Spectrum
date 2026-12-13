@@ -1,4 +1,5 @@
 # Shopper Spectrum: Customer Segmentation and Product Recommendations
+Live app: https://shop-spectrum.streamlit.app/
 
 Two things built from one year of online retail transactions (Dec 2022 to Dec 2023, 541,909 raw rows):
 
